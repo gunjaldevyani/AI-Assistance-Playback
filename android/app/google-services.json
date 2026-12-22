@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "109530180283",
+    "project_id": "playback-dc032",
+    "storage_bucket": "playback-dc032.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:109530180283:android:bdbd99f924ede2f12b179e",
+        "android_client_info": {
+          "package_name": "music.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCqCn58g7vDqS-wdk8gpYJCcujjlXpRre8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
